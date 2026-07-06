@@ -1,0 +1,6 @@
+{
+  "name": "DojoConnect",
+  "description": "Plataforma web educacional inspirada no ClassDojo, conectando professores, pais, alunos e líderes escolares com gamificação socioemocional e comunicação integrada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
